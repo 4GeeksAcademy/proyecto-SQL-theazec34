@@ -1,1 +1,0 @@
-# proyecto-SQL-theazec34
